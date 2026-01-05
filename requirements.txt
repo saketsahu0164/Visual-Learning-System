@@ -1,0 +1,14 @@
+# --- Core Animation Engine ---  
+manim  
+manimgl  # Optional: For interactive rendering if preferred, but 'manim' is standard  
+  
+# --- AI Logic (Free Tier) ---  
+google-generativeai  # For Gemini API  
+python-dotenv        # To load your API key securely from .env  
+  
+# --- Free Voiceover (TTS) ---  
+edge-tts             # High-quality free neural voices (Microsoft Edge backend)  
+nest-asyncio         # Required to run edge-tts (async) within scripts  
+  
+# --- System Utilities ---  
+pydub                # For easier audio manipulation if needed  

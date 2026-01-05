@@ -1,0 +1,14 @@
+
+        {
+          "topic": "Error in Script Generation",
+          "scenes": [
+            {
+              "id": 1,
+              "narration": "There was an error generating the script. Please check the logs.",
+              "visual_type": "diagram",
+              "visual_details": "Error message displayed",
+              "animation": "Fade in text"
+            }
+          ]
+        }
+        

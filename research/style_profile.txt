@@ -1,0 +1,21 @@
+VISUALIZATION STYLE PROFILE
+---------------------------
+Reference Video: "How Web Sockets Work"
+Analyst: Engineer
+
+1. VISUAL ASSETS
+   - Headers: Use "Monospace" font (looks like code).
+   - Logic Flow: Use simple Flowcharts (Rectangles connected by Arrows).
+   - Data Structures: Use Bit-level diagrams (Grid of small squares).
+   - Background: Dark Grey (#1e1e1e) for a "Dark Mode" IDE look.
+
+2. ANIMATION RULES
+   - Creation: Use "Write" animation for text and lines.
+   - Appearance: Use "FadeIn" for boxes and images.
+   - Pacing: Fast and snappy. No slow fades.
+   - Transitions: "Slide Left" to move to the next concept.
+
+3. TONE & NARRATION
+   - Tone: Expert, Technical, Direct.
+   - Structure: Problem -> Solution -> Deep Dive -> Application.
+   - Avoid: Sugar-coating, generic intros, "Hey guys".
